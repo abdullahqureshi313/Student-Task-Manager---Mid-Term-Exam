@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Task Manager</h1>
+    </header>
+    <main>
+        <!-- Task Form Section -->
+        <section class="task-form">
+            <h2>Add New Task</h2>
+            <form id="task-form">
+                <label for="task-name">Task Name:</label>
+                <input 
+                    type="text" 
+                    id="task-name" 
+                    placeholder="Enter task name" 
+                    required
+                >
+                <label for="subject">Subject:</label>
+                <select id="subject" required>
+                    <option value="">Select Subject</option>
+                    <option value="Math">Math</option>
+                    <option value="Science">Science</option>
+                    <option value="English">English</option>
+                    <option value="Web Development">Web Development</option>
+                </select>
+                <label for="due-date">Due Date:</label>
+                <input 
+                    type="date" 
+                    id="due-date" 
+                    required
+                >
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+        <!-- Filter and Sort Section -->
+        <section class="task-controls">
+            <h2>Task</h2>
+            <label for="filter-subject">Filter by Subject:</label>
+            <select id="filter-subject">
+                <option value="All">All Subjects</option>
+                <option value="Math">Math</option>
+                <option value="Science">Science</option>
+                <option value="English">English</option>
+                <option value="Web Development">Web Development</option>
+            </select>
+            <button id="sort-date" type="button">Sort by Due Date</button>
+        </section>
+        <!-- Task List Section -->
+        <section class="task-list">
+            <h2>Tasks</h2>
+            <ul id="tasks">
+                <!-- Tasks will be displayed here using JavaScript -->
+            </ul>
+        </section>
+        <!-- API Section -->
+        <section class="api-section">
+            <h2>API Data</h2>
+            <button id="fetch-api" type="button">Fetch API Data</button>
+            <div id="api-data">
+                <!-- Fetched API data will be displayed here -->
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
